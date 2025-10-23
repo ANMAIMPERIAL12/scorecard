@@ -8,7 +8,7 @@ body{
     height: 100vh;
     align-items: center;
     justify-content: center;
-    background-image: url(../../webdev/soloproject2/images/basket4.jpg);
+    background-image: url(images/basket4.jpg);
 
     background-size: cover;
 }
